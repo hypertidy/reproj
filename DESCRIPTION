@@ -27,4 +27,4 @@ Encoding: UTF-8
 SystemRequirements: PROJ (>= 6.3.1)
 BugReports: https://github.com/hypertidy/reproj/issues
 URL: https://github.com/hypertidy/reproj, https://hypertidy.github.io/reproj/
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.1

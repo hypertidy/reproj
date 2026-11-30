@@ -11,5 +11,7 @@ export(reproj_extent)
 export(reproj_xy)
 export(reproj_xyz)
 importFrom(PROJ,proj_trans_create)
-importFrom(wk,wk_transform)
-importFrom(wk,xy)
+importFrom(wk,
+  wk_transform,
+  xy
+)

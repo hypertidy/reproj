@@ -77,6 +77,16 @@ You can install the dev version of reproj from [github](https://github.com/hyper
 remotes::install_github("hypertidy/reproj")
 ```
 
+## Troubleshooting
+
+If transformations fail with `proj_create: Cannot find proj.db`, the PROJ library can't locate its database. This can happen when R packages are built against a system PROJ (e.g. from Homebrew or conda) whose data directory isn't on the search path. Set `PROJ_LIB` to the directory containing `proj.db` before loading reproj, for example on macOS with Homebrew:
+
+```r
+Sys.setenv(PROJ_LIB = file.path(system("brew --prefix proj", intern = TRUE), "share", "proj"))
+```
+
+To make this permanent, add `PROJ_LIB=...` to your `~/.Renviron`. 
+
 ## Example
 
 This example shows how to convert between coordinate systems: 
